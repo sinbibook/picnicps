@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.7.0",
-    "generatedAt": "2026-11-29T07:24:46.802100434Z",
+    "version": "1.8.0",
+    "generatedAt": "2026-11-29T07:26:23.578400756Z",
     "templateType": "trip_b",
     "propertyId": "59a01b2f-6114-43d4-ae8e-c1b005d65263",
     "homepageId": "01a2261c-2716-7f45-8d32-9f10bac315d6"
@@ -1699,7 +1699,48 @@
                 },
                 {
                   "title": "Landscape",
-                  "images": [ ],
+                  "images": [
+                    {
+                      "id": "01a22632-a122-76c9-8f23-811d175b9fd8",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_about/1795937181042-nrr091vlgk.jpg",
+                      "sortOrder": 5,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "e562b799-163a-406f-b3e0-c71567040c05"
+                    },
+                    {
+                      "id": "01a22632-a05e-7532-afd2-e7a7f13b21aa",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_about/1795937181042-n4yjdi9uup.jpg",
+                      "sortOrder": 6,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "e562b799-163a-406f-b3e0-c71567040c05"
+                    },
+                    {
+                      "id": "01a22632-a139-7ee6-ab6d-639dc5e30781",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_about/1795937181013-hf8b2vicl1.jpg",
+                      "sortOrder": 7,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "e562b799-163a-406f-b3e0-c71567040c05"
+                    },
+                    {
+                      "id": "01a22632-a0ae-7429-b972-6d594c205014",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_about/1795937181013-jhec3jonkv.jpg",
+                      "sortOrder": 8,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "e562b799-163a-406f-b3e0-c71567040c05"
+                    },
+                    {
+                      "id": "01a22632-a143-7092-bd05-5b2bb268ea4e",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_about/1795937181010-z21m1eyoxb.jpg",
+                      "sortOrder": 9,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "e562b799-163a-406f-b3e0-c71567040c05"
+                    }
+                  ],
                   "blockId": "e562b799-163a-406f-b3e0-c71567040c05",
                   "description": "당신을 위한 동화같은 공간,\n강화 피크닉 펜션에서 행복한 시간 되시기를 바랍니다."
                 }
