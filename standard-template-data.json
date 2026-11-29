@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.9.0",
-    "generatedAt": "2026-11-29T07:27:38.851875469Z",
+    "version": "1.10.0",
+    "generatedAt": "2026-11-29T07:34:50.312083215Z",
     "templateType": "trip_b",
     "propertyId": "59a01b2f-6114-43d4-ae8e-c1b005d65263",
     "homepageId": "01a2261c-2716-7f45-8d32-9f10bac315d6"
@@ -1849,10 +1849,110 @@
             {
               "hero": {
                 "title": "",
-                "images": [ ],
+                "images": [
+                  {
+                    "id": "01a2263a-5d06-7955-a7c1-ae130d41c74b",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/nearby_attractions_hero/1795937688044-jrkrzza4h0.webp",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
                 "description": ""
               },
-              "about": [ ],
+              "about": [
+                {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "01a2263a-5c41-72b6-b191-b681df1aeb1f",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/nearby_attractions_about/1795937688081-5l3c0d534v.webp",
+                      "sortOrder": 0,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "04fe86a5-d23d-4d91-ab71-4bf5d98391c6"
+                    }
+                  ],
+                  "blockId": "04fe86a5-d23d-4d91-ab71-4bf5d98391c6",
+                  "description": ""
+                },
+                {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "01a2263a-5cbb-76c0-8a4f-7213b2973df7",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/nearby_attractions_about/1795937688080-ee8874tjdi.webp",
+                      "sortOrder": 1,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "901e139d-923f-4241-8d31-5b29de61b629"
+                    }
+                  ],
+                  "blockId": "901e139d-923f-4241-8d31-5b29de61b629",
+                  "description": ""
+                },
+                {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "01a2263a-5c8c-7c36-8912-c2b78b609b83",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/nearby_attractions_about/1795937688079-il444i7d8k.webp",
+                      "sortOrder": 2,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "8e2f59fb-f661-43f9-98e5-64cbf41681e9"
+                    }
+                  ],
+                  "blockId": "8e2f59fb-f661-43f9-98e5-64cbf41681e9",
+                  "description": ""
+                },
+                {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "01a2263a-5c60-76b5-8bb8-024f5c29cf25",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/nearby_attractions_about/1795937688056-qchybsxrhx.webp",
+                      "sortOrder": 3,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "5b3ce70c-b864-4eac-aeb5-5a9c8588c634"
+                    }
+                  ],
+                  "blockId": "5b3ce70c-b864-4eac-aeb5-5a9c8588c634",
+                  "description": ""
+                },
+                {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "01a2263a-5c41-7ed5-802f-577becc5205f",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/nearby_attractions_about/1795937688082-zgjal3uzio.webp",
+                      "sortOrder": 4,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "da723d4c-c8b1-4a47-b4d2-0eadf382e3eb"
+                    }
+                  ],
+                  "blockId": "da723d4c-c8b1-4a47-b4d2-0eadf382e3eb",
+                  "description": ""
+                },
+                {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "01a2263a-5c4d-7a1c-bffd-a03b417565b5",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/nearby_attractions_about/1795937688050-9niajqlryz.webp",
+                      "sortOrder": 5,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "26657813-0571-45a8-903d-9cc18a7db419"
+                    }
+                  ],
+                  "blockId": "26657813-0571-45a8-903d-9cc18a7db419",
+                  "description": ""
+                }
+              ],
               "enabled": true
             }
           ]
