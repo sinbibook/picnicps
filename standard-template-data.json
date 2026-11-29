@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.8.0",
-    "generatedAt": "2026-11-29T07:26:23.578400756Z",
+    "version": "1.9.0",
+    "generatedAt": "2026-11-29T07:27:38.851875469Z",
     "templateType": "trip_b",
     "propertyId": "59a01b2f-6114-43d4-ae8e-c1b005d65263",
     "homepageId": "01a2261c-2716-7f45-8d32-9f10bac315d6"
@@ -1824,7 +1824,16 @@
             {
               "hero": {
                 "title": "",
-                "images": [ ],
+                "images": [
+                  {
+                    "id": "01a22633-c596-7fce-8c7b-5bfde224374d",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/reservation_hero/1795937255632-spauinppxl.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
                 "description": ""
               },
               "about": {
