@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.4.0",
-    "generatedAt": "2026-11-29T07:16:14.813677989Z",
+    "version": "1.5.0",
+    "generatedAt": "2026-11-29T07:22:20.348366930Z",
     "templateType": "trip_b",
     "propertyId": "59a01b2f-6114-43d4-ae8e-c1b005d65263",
     "homepageId": "01a2261c-2716-7f45-8d32-9f10bac315d6"
@@ -1533,10 +1533,130 @@
             {
               "hero": {
                 "title": "",
-                "images": [ ],
+                "images": [
+                  {
+                    "id": "01a2262e-eadc-7142-9916-3b6e83066e75",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_hero/1795936936683-msf451flt9.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2262e-ea46-7234-9b9e-55b09703fd51",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_hero/1795936936648-btgzs9ga2r.jpg",
+                    "sortOrder": 1,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2262e-eac9-7a72-a897-7716114e43c4",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_hero/1795936936646-nf01djw8iw.jpg",
+                    "sortOrder": 2,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2262e-ead8-76a4-90e7-b65dd022b567",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_hero/1795936936684-x5m2s0kizt.jpg",
+                    "sortOrder": 3,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2262e-ea3d-77b3-80a7-8c8b1eb442d3",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_hero/1795936936685-mrj197hgwn.jpg",
+                    "sortOrder": 4,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2262e-e86e-7bd3-a7c7-1410f65da31b",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_hero/1795936936646-denm72bx4u.jpg",
+                    "sortOrder": 5,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2262e-ea07-7471-a206-07a85a2a32d6",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_hero/1795936936647-j4rmuit5ve.jpg",
+                    "sortOrder": 6,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2262e-e90f-7a42-bbb5-3a92b9bea8a3",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_hero/1795936936683-xfdyc935a7.jpg",
+                    "sortOrder": 7,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2262e-eb03-71b4-a1aa-1c66dc6828df",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_hero/1795936936648-5nukjvknbk.jpg",
+                    "sortOrder": 8,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2262e-ea08-7de9-8d07-edbb552e1b35",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_hero/1795936936684-hrg93ym1au.jpg",
+                    "sortOrder": 9,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2262e-e926-7333-8155-f9a6ff9cb662",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_hero/1795936936649-kndzh7qbbo.jpg",
+                    "sortOrder": 10,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2262e-e98a-79cc-8c6f-1734e057abfc",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_hero/1795936936684-6xbjzezcms.jpg",
+                    "sortOrder": 11,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2262e-e8ad-759b-9f3f-4a786bbc3757",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_hero/1795936936683-eqwfo2mgko.jpg",
+                    "sortOrder": 12,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a2262e-e9a2-7786-b31f-85fd0864f1c4",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_hero/1795936936649-sbfe67pmke.jpg",
+                    "sortOrder": 13,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
                 "description": ""
               },
-              "about": [ ]
+              "about": [
+                {
+                  "title": "",
+                  "images": [ ],
+                  "blockId": "a586b1d3-5014-499c-9a71-a256eb4c00e9",
+                  "description": " 오직 당신만을 위한 쉼터,\n강화 피크닉 펜션에 오신 것을 환영합니다.\n\n저희 펜션은 공기가 맑은 강화도에 위치해 있으며\n서울과 인접해 일상에 지쳐 여행을 계획하시는 분들을 위한\n최적의 장소입니다.\n\n서해 앞바다가 바로 보이는 전망 좋은 꿈 같은 장소이자\n시원한 바다향을 물씬 느낄 수 있는 지중해풍 인테리어로\n동화 속 주인공이 된 듯한 힐링 여행을 즐길 수 있습니다.\n\n또한 자연을 벗삼아 휴식을 취할 수 있도록\n직접 관리하는 피크닉 정원, 잔디 마당... 그리고 여행의 꽃,\n바베큐 파티까지!\n\n 연인과 함께, 가족과 함께 그려오던 행복한 여행!\n 강화 피크닉 펜션에서 함께하세요.\n언제나 최선을 다하겠습니다."
+                }
+              ]
             }
           ]
         },
