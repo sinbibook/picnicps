@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.6.0",
-    "generatedAt": "2026-11-29T07:23:58.733424944Z",
+    "version": "1.7.0",
+    "generatedAt": "2026-11-29T07:24:46.802100434Z",
     "templateType": "trip_b",
     "propertyId": "59a01b2f-6114-43d4-ae8e-c1b005d65263",
     "homepageId": "01a2261c-2716-7f45-8d32-9f10bac315d6"
@@ -1701,7 +1701,7 @@
                   "title": "Landscape",
                   "images": [ ],
                   "blockId": "e562b799-163a-406f-b3e0-c71567040c05",
-                  "description": ""
+                  "description": "당신을 위한 동화같은 공간,\n강화 피크닉 펜션에서 행복한 시간 되시기를 바랍니다."
                 }
               ]
             }
