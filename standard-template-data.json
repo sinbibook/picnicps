@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.1.0",
-    "generatedAt": "2026-11-29T07:12:22.008914527Z",
+    "version": "1.2.0",
+    "generatedAt": "2026-11-29T07:13:33.197709106Z",
     "templateType": "trip_b",
     "propertyId": "59a01b2f-6114-43d4-ae8e-c1b005d65263",
     "homepageId": "01a2261c-2716-7f45-8d32-9f10bac315d6"
@@ -1680,7 +1680,10 @@
           },
           "enMain": null
         },
-        "color": null
+        "color": {
+          "primary": "#EBF9FF",
+          "secondary": "#333333"
+        }
       },
       "property": {
         "name": "강화 피크닉 펜션",
