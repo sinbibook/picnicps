@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.5.0",
-    "generatedAt": "2026-11-29T07:22:20.348366930Z",
+    "version": "1.6.0",
+    "generatedAt": "2026-11-29T07:23:58.733424944Z",
     "templateType": "trip_b",
     "propertyId": "59a01b2f-6114-43d4-ae8e-c1b005d65263",
     "homepageId": "01a2261c-2716-7f45-8d32-9f10bac315d6"
@@ -1652,9 +1652,56 @@
               "about": [
                 {
                   "title": "",
-                  "images": [ ],
+                  "images": [
+                    {
+                      "id": "01a22630-693a-7fc9-ada6-4d778cb43f2a",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_about/1795937035684-j42e3h1pb0.jpg",
+                      "sortOrder": 0,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "a586b1d3-5014-499c-9a71-a256eb4c00e9"
+                    },
+                    {
+                      "id": "01a22630-69ef-7be9-a997-a6f51e2c72b0",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_about/1795937035683-5umwu13moh.jpg",
+                      "sortOrder": 1,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "a586b1d3-5014-499c-9a71-a256eb4c00e9"
+                    },
+                    {
+                      "id": "01a22630-6939-75eb-b518-a37598ee1b4a",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_about/1795937035680-01zsx2aw9m.jpg",
+                      "sortOrder": 2,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "a586b1d3-5014-499c-9a71-a256eb4c00e9"
+                    },
+                    {
+                      "id": "01a22630-69c8-77f6-9298-f0aaeb36b097",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_about/1795937035680-jw8d6f65d1.jpg",
+                      "sortOrder": 3,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "a586b1d3-5014-499c-9a71-a256eb4c00e9"
+                    },
+                    {
+                      "id": "01a22630-69b8-7bb0-8d7a-04d245647201",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2261c-2716-7f45-8d32-9f10bac315d6/main_about/1795937035680-dcy72zwqkk.jpg",
+                      "sortOrder": 4,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "a586b1d3-5014-499c-9a71-a256eb4c00e9"
+                    }
+                  ],
                   "blockId": "a586b1d3-5014-499c-9a71-a256eb4c00e9",
                   "description": " 오직 당신만을 위한 쉼터,\n강화 피크닉 펜션에 오신 것을 환영합니다.\n\n저희 펜션은 공기가 맑은 강화도에 위치해 있으며\n서울과 인접해 일상에 지쳐 여행을 계획하시는 분들을 위한\n최적의 장소입니다.\n\n서해 앞바다가 바로 보이는 전망 좋은 꿈 같은 장소이자\n시원한 바다향을 물씬 느낄 수 있는 지중해풍 인테리어로\n동화 속 주인공이 된 듯한 힐링 여행을 즐길 수 있습니다.\n\n또한 자연을 벗삼아 휴식을 취할 수 있도록\n직접 관리하는 피크닉 정원, 잔디 마당... 그리고 여행의 꽃,\n바베큐 파티까지!\n\n 연인과 함께, 가족과 함께 그려오던 행복한 여행!\n 강화 피크닉 펜션에서 함께하세요.\n언제나 최선을 다하겠습니다."
+                },
+                {
+                  "title": "Landscape",
+                  "images": [ ],
+                  "blockId": "e562b799-163a-406f-b3e0-c71567040c05",
+                  "description": ""
                 }
               ]
             }
